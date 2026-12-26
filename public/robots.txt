@@ -1,0 +1,22 @@
+# RDP Construction Company — https://rdpcc.org
+#
+# Every public page on this site must be crawlable. Nothing here blocks
+# JavaScript, CSS, fonts, images or any route: the site is a single-page app, so
+# blocking render resources would leave crawlers with an empty document.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://rdpcc.org/sitemap.xml
